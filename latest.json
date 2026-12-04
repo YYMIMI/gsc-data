@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-04",
+  "repository": "YYMIMI/gsc-data",
+  "manifest": {
+    "path": "snapshots/2026-12-04/manifest.json",
+    "sha256": "7195398de4c9982876c8230143891953c719e5826f674d75e40260597d02ffd8"
+  },
+  "counts": {
+    "GSC": 9001,
+    "GA4": 229,
+    "total": 9230
+  },
+  "workbenchImportStatus": "pending_sync"
+}

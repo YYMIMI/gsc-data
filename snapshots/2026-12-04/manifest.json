@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-04",
+  "generatedAt": "2026-12-04T07:40:46.123578+00:00",
+  "format": "seo26-bot-metrics/v1",
+  "repository": "YYMIMI/gsc-data",
+  "scope": "Validated 2026-12-04 collection batch; not the complete workbench historical database",
+  "metrics": {
+    "path": "snapshots/2026-12-04/metrics.jsonl.gz",
+    "sha256": "b2633f6db801fb3e5bca8ee7e290c34a34de15e5669a7a3814c83759037e7ab4",
+    "bytes": 541911,
+    "role": "bot_metrics",
+    "records": 9230
+  },
+  "counts": {
+    "GSC": 9001,
+    "GA4": 229,
+    "total": 9230
+  },
+  "datasets": {
+    "gscSiteReference": 48,
+    "gscQueryReference": 8953,
+    "ga4SiteDaily": 34,
+    "ga4OrganicLandingDaily": 32,
+    "ga4EventDailyReference": 163
+  },
+  "files": [
+    {
+      "path": "snapshots/2026-12-04/metrics.jsonl.gz",
+      "sha256": "b2633f6db801fb3e5bca8ee7e290c34a34de15e5669a7a3814c83759037e7ab4",
+      "bytes": 541911,
+      "role": "bot_metrics",
+      "records": 9230
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/gsc_site_window_28day.csv",
+      "sha256": "48f35426f38fca969955044539fe92b49758ef5fe888e96c68e61b1133311686",
+      "bytes": 19279,
+      "role": "source_csv",
+      "records": 52,
+      "sourceSha256": "6060e2ccb57e199aa2a1f2b443d7c3f8c0849ad07c47a3b153c2284b18565cdd"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/gsc_28v28_site_window_comparison.csv",
+      "sha256": "7bef42c59d8aa0cf49c208ee0fcd77f7933a86b0e491a3fde5c662ab4fe81917",
+      "bytes": 7447,
+      "role": "comparison",
+      "records": 26,
+      "sourceSha256": "ae580f5853df94799dd3692727707212bf8ce5fe3e84443667162f80af40e179"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/gsc_query_window_28day.csv.gz",
+      "sha256": "7db785da0fb8181c92ce88615bd9d9e7b133aefff4871c9267cae72b577047de",
+      "bytes": 152821,
+      "role": "source_csv",
+      "records": 8953,
+      "sourceSha256": "1c529ea3734a87a54db52afd8665a65eeda2304886957531822bb3682915aa84"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/gsc_query_coverage.csv",
+      "sha256": "4b3daf525fc0ff48db239e8501f8db4709173b5633b5d29c3ae8d35004b7eacc",
+      "bytes": 6562,
+      "role": "coverage",
+      "records": 52,
+      "sourceSha256": "3b3de23c66b468e6e75cccdf61d9efddf9b89af6e2c59fb17e81f85a3b4e6fe1"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/ga4_site.csv",
+      "sha256": "b3390709ac2250d50c71dc2fe9f77a137356221469a13dfea4a75c6437959945",
+      "bytes": 11847,
+      "role": "source_csv",
+      "records": 34,
+      "sourceSha256": "7e984faf52989b5f382c1c438fbff2e800cac864207dbf66132d3279054a7d98"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/ga4_landing.csv",
+      "sha256": "1a2a338fd13a51a28b41d17d6fa682b877b05b62a3e4f31e0b6a8d7d5379e509",
+      "bytes": 13618,
+      "role": "source_csv",
+      "records": 32,
+      "sourceSha256": "1d1e29d22affb12de447b752f8344df97a26640e669207b352186d2f13427a6f"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/ga4_events.csv",
+      "sha256": "ee71c2aca89e324ae49ad7b653b8d11a2b867f67d8c3479b9f8516333001199b",
+      "bytes": 57316,
+      "role": "source_csv",
+      "records": 163,
+      "sourceSha256": "1319e1cc3937964e23d836c1752555661d7aea8ca59fc6a5bb8cc4b1ff7d2546"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/ga4_coverage.csv",
+      "sha256": "24775a809a914384a9f4c7db91d31d87a3baf114d89bf7c3adc556af0d94674a",
+      "bytes": 16778,
+      "role": "coverage",
+      "records": 156,
+      "sourceSha256": "c9c569a37e11ed535a8f25d574d66fa755d61b10994a3dce62b9938cc9f630ff"
+    },
+    {
+      "path": "snapshots/2026-12-04/csv/ga4_api_quality.csv",
+      "sha256": "aa40ed3f62c7eaf5e398740ca55f4b538ebdd8b54f330c58ecfa97a2a6b93b28",
+      "bytes": 28275,
+      "role": "api_quality",
+      "records": 42,
+      "sourceSha256": "98fe17255d4152e43dd38749a921ecb9f5a38eaecefcda49789abae4f551467c"
+    },
+    {
+      "path": "snapshots/2026-12-04/pending_query_jobs.json",
+      "sha256": "5daf6c0052cee289b396fa633cd89370b4328df22306b9f76e43c489a50c6dc9",
+      "bytes": 10592,
+      "role": "pending_queue",
+      "records": 14
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/ga4_event_daily_reference_001.csv",
+      "sha256": "9735327d1c14ff3f97ceb1827efc120bf6bb05234b8d9263f144abe95bc63bad",
+      "bytes": 52689,
+      "role": "public_bot_csv",
+      "records": 163
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/ga4_landing_daily_001.csv",
+      "sha256": "4a5fbb4fde24bf304e683c96c96b1023f873dfd9d07285b15717e6adbd718105",
+      "bytes": 11365,
+      "role": "public_bot_csv",
+      "records": 32
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/ga4_site_daily_001.csv",
+      "sha256": "1fe070cc12bc2ed63c413a2e8c55125710cb3eb6be3a0ad79ede1d376b2e7382",
+      "bytes": 10407,
+      "role": "public_bot_csv",
+      "records": 34
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_001.csv",
+      "sha256": "e44ca5a62ff97c1a398c7c6e430c2fed091f41564e60d431f6d9a465d91d0455",
+      "bytes": 193843,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_002.csv",
+      "sha256": "01fe4ef080f642b8a56a05b9e7e7508d9ba5d89519b7f39c8b1ff6203ce689c0",
+      "bytes": 195098,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_003.csv",
+      "sha256": "5b80b4350e01828624f40a3d53ee46f300105496649fdbd4a829e9cc2478bf9c",
+      "bytes": 194010,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_004.csv",
+      "sha256": "b77545542e1d6b04d9645ffdbdeeb0db4f927f7db68bc54ac2550f2de061883f",
+      "bytes": 192415,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_005.csv",
+      "sha256": "557439b03fc7726c2cf655bfbc23b471cc8b93ff7fe25ba4a67cbfdaabb30be7",
+      "bytes": 193590,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_006.csv",
+      "sha256": "111b699d5674fe3eddd99151e342ecb696109c9206f0b8a2c1da0fe3ee88e9cc",
+      "bytes": 191237,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_007.csv",
+      "sha256": "a2c039064d0185f165ad11670e653cc4a4ebb63b4f61b7b5693cafc662ad6f76",
+      "bytes": 190165,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_008.csv",
+      "sha256": "e4f30a5fe17741e94a671a6142c25a6b576b23489cdca01636e49063e665641a",
+      "bytes": 192252,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_009.csv",
+      "sha256": "f217cbbead5702127d09f0afda63e72a93e46af77dfb078b87d7cc8b34b6a7d7",
+      "bytes": 194057,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_010.csv",
+      "sha256": "1f80e9f26d87186e9b0b0d04260aa7eab725dd1c32d5c2dadc75402ded69ae40",
+      "bytes": 190119,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_011.csv",
+      "sha256": "6b18b3295e2ed6f841cd3baa2bced5c94ffe18e8fce47ac432d3ec6a3d8a8d7a",
+      "bytes": 193642,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_012.csv",
+      "sha256": "53ba9d1538a50f8860ffc7bbee41067025332e9a44d04fdcb9989ca7e5b096e7",
+      "bytes": 189415,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_013.csv",
+      "sha256": "6ec8240a1577ab04dc6adb715b5b3095e1da5d5d8066a42c2cb008ea2321dae9",
+      "bytes": 193174,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_014.csv",
+      "sha256": "257b108b18098bf010687b2c74fcfb4e67416127697278b451c828ef98fcdce3",
+      "bytes": 192402,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_015.csv",
+      "sha256": "de4e59cc79956a384249784a2a93d714447d617a01266aa249c6bd4421d3dd44",
+      "bytes": 190119,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_016.csv",
+      "sha256": "15c33eff231ae677dfc71c58941ec1d724c4b92d99fbd7552446b3e36c6efbb8",
+      "bytes": 192269,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_017.csv",
+      "sha256": "a4674a92d2018ff37480a35e9ea0414774044c9c8d2f7a101bb2e5dd1b4d1a73",
+      "bytes": 188882,
+      "role": "public_bot_csv",
+      "records": 500
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_018.csv",
+      "sha256": "93467a6181ee86abda76dda3365937b7ddca4e3ba8ff34430d1736f0bffa184b",
+      "bytes": 170201,
+      "role": "public_bot_csv",
+      "records": 453
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_site_window_28day_reference_001.csv",
+      "sha256": "a34a47ec58fcad075670308a28f159a22e92ef4100804f9f8f288811baaa2343",
+      "bytes": 17781,
+      "role": "public_bot_csv",
+      "records": 48
+    }
+  ],
+  "workbenchImportStatus": "pending_sync",
+  "lastVerifiedWorkbenchRevision": 169,
+  "sourceEvidenceAvailability": "Owner retains original Google API evidence; source hashes and row numbers are preserved in the export.",
+  "sourceArtifacts": [
+    {
+      "name": "workbench-ga4-query-2026-12-04-fill.zip",
+      "sha256": "c8610058d4f7290087f47f8bc619b028be92cd394bdc526c34b0a7ed22100d34",
+      "records": 9182
+    },
+    {
+      "name": "gsc_site_window_28day_reference.json",
+      "sha256": "2d04d40efd11112035c2fd2b62dff65fc94162578836d5385acce5e6d94c1f93",
+      "records": 48
+    }
+  ],
+  "privacy": {
+    "heldSensitiveQueryRows": 6,
+    "includesCredentials": false,
+    "includesCustomerEnquiries": false,
+    "botAbsolutePathsRemoved": true,
+    "privateEvidenceLinksRemoved": true
+  },
+  "normalization": {
+    "preserved": "Original IDs, measurements, date windows, exact properties, query/page, nulls and aggregation roles",
+    "botOnlyFields": [
+      "dataset",
+      "sourceFile",
+      "sourceSha256",
+      "sourceRow",
+      "eventName",
+      "eventCount"
+    ],
+    "workbenchImport": "Public bot exports are not original workbench import files. Original candidates remain with the owner."
+  },
+  "windows": {
+    "GSC": {
+      "previous": [
+        "2026-10-04",
+        "2026-10-31"
+      ],
+      "current": [
+        "2026-11-01",
+        "2026-11-28"
+      ],
+      "timezone": "America/Los_Angeles"
+    },
+    "GA4": {
+      "increment": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "timezone": "per property"
+    }
+  },
+  "gaps": {
+    "pendingQueryJobs": 14,
+    "gscPermissionMissingSites": [
+      "site_S03"
+    ],
+    "ga4SuccessNoRowsSites": [
+      "site_B02",
+      "site_S05",
+      "site_S07",
+      "site_S09",
+      "site_BC01",
+      "site_SC01"
+    ],
+    "commonVerifiedPageCutoff": "2026-11-24"
+  },
+  "quota": {
+    "collectionAttemptsRolling24h": 99,
+    "localOperationalCap": 99,
+    "googleOfficialLimitIsDifferent": true,
+    "githubUploadConsumesGoogleQuota": false
+  }
+}

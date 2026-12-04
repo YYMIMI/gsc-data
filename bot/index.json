@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2026-12-04",
+  "totalRecords": 9230,
+  "csvNullRepresentation": "empty field",
+  "files": [
+    {
+      "path": "snapshots/2026-12-04/bot/ga4_event_daily_reference_001.csv",
+      "sha256": "9735327d1c14ff3f97ceb1827efc120bf6bb05234b8d9263f144abe95bc63bad",
+      "bytes": 52689,
+      "role": "public_bot_csv",
+      "records": 163,
+      "dataset": "ga4_event_daily_reference",
+      "part": 1,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/ga4_event_daily_reference_001.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/ga4_landing_daily_001.csv",
+      "sha256": "4a5fbb4fde24bf304e683c96c96b1023f873dfd9d07285b15717e6adbd718105",
+      "bytes": 11365,
+      "role": "public_bot_csv",
+      "records": 32,
+      "dataset": "ga4_landing_daily",
+      "part": 1,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/ga4_landing_daily_001.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/ga4_site_daily_001.csv",
+      "sha256": "1fe070cc12bc2ed63c413a2e8c55125710cb3eb6be3a0ad79ede1d376b2e7382",
+      "bytes": 10407,
+      "role": "public_bot_csv",
+      "records": 34,
+      "dataset": "ga4_site_daily",
+      "part": 1,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/ga4_site_daily_001.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_001.csv",
+      "sha256": "e44ca5a62ff97c1a398c7c6e430c2fed091f41564e60d431f6d9a465d91d0455",
+      "bytes": 193843,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 1,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_001.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_002.csv",
+      "sha256": "01fe4ef080f642b8a56a05b9e7e7508d9ba5d89519b7f39c8b1ff6203ce689c0",
+      "bytes": 195098,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 2,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_002.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_003.csv",
+      "sha256": "5b80b4350e01828624f40a3d53ee46f300105496649fdbd4a829e9cc2478bf9c",
+      "bytes": 194010,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 3,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_003.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_004.csv",
+      "sha256": "b77545542e1d6b04d9645ffdbdeeb0db4f927f7db68bc54ac2550f2de061883f",
+      "bytes": 192415,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 4,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_004.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_005.csv",
+      "sha256": "557439b03fc7726c2cf655bfbc23b471cc8b93ff7fe25ba4a67cbfdaabb30be7",
+      "bytes": 193590,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 5,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_005.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_006.csv",
+      "sha256": "111b699d5674fe3eddd99151e342ecb696109c9206f0b8a2c1da0fe3ee88e9cc",
+      "bytes": 191237,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 6,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_006.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_007.csv",
+      "sha256": "a2c039064d0185f165ad11670e653cc4a4ebb63b4f61b7b5693cafc662ad6f76",
+      "bytes": 190165,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 7,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_007.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_008.csv",
+      "sha256": "e4f30a5fe17741e94a671a6142c25a6b576b23489cdca01636e49063e665641a",
+      "bytes": 192252,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 8,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_008.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_009.csv",
+      "sha256": "f217cbbead5702127d09f0afda63e72a93e46af77dfb078b87d7cc8b34b6a7d7",
+      "bytes": 194057,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 9,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_009.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_010.csv",
+      "sha256": "1f80e9f26d87186e9b0b0d04260aa7eab725dd1c32d5c2dadc75402ded69ae40",
+      "bytes": 190119,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 10,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_010.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_011.csv",
+      "sha256": "6b18b3295e2ed6f841cd3baa2bced5c94ffe18e8fce47ac432d3ec6a3d8a8d7a",
+      "bytes": 193642,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 11,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_011.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_012.csv",
+      "sha256": "53ba9d1538a50f8860ffc7bbee41067025332e9a44d04fdcb9989ca7e5b096e7",
+      "bytes": 189415,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 12,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_012.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_013.csv",
+      "sha256": "6ec8240a1577ab04dc6adb715b5b3095e1da5d5d8066a42c2cb008ea2321dae9",
+      "bytes": 193174,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 13,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_013.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_014.csv",
+      "sha256": "257b108b18098bf010687b2c74fcfb4e67416127697278b451c828ef98fcdce3",
+      "bytes": 192402,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 14,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_014.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_015.csv",
+      "sha256": "de4e59cc79956a384249784a2a93d714447d617a01266aa249c6bd4421d3dd44",
+      "bytes": 190119,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 15,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_015.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_016.csv",
+      "sha256": "15c33eff231ae677dfc71c58941ec1d724c4b92d99fbd7552446b3e36c6efbb8",
+      "bytes": 192269,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 16,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_016.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_017.csv",
+      "sha256": "a4674a92d2018ff37480a35e9ea0414774044c9c8d2f7a101bb2e5dd1b4d1a73",
+      "bytes": 188882,
+      "role": "public_bot_csv",
+      "records": 500,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 17,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_017.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_query_window_28day_reference_018.csv",
+      "sha256": "93467a6181ee86abda76dda3365937b7ddca4e3ba8ff34430d1736f0bffa184b",
+      "bytes": 170201,
+      "role": "public_bot_csv",
+      "records": 453,
+      "dataset": "gsc_query_window_28day_reference",
+      "part": 18,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_query_window_28day_reference_018.csv"
+    },
+    {
+      "path": "snapshots/2026-12-04/bot/gsc_site_window_28day_reference_001.csv",
+      "sha256": "a34a47ec58fcad075670308a28f159a22e92ef4100804f9f8f288811baaa2343",
+      "bytes": 17781,
+      "role": "public_bot_csv",
+      "records": 48,
+      "dataset": "gsc_site_window_28day_reference",
+      "part": 1,
+      "url": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/snapshots/2026-12-04/bot/gsc_site_window_28day_reference_001.csv"
+    }
+  ]
+}

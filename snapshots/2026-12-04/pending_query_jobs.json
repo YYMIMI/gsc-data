@@ -1,0 +1,426 @@
+{
+  "requests": [
+    {
+      "domain": "melonebrisbaneroofing.com.au",
+      "property": "https://www.melonebrisbaneroofing.com.au/",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonebrisbaneroofing.com.au",
+      "property": "https://www.melonebrisbaneroofing.com.au/",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "sydneywaterprooftiling.com.au",
+      "property": "sc-domain:sydneywaterprooftiling.com.au",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "sydneywaterprooftiling.com.au",
+      "property": "sc-domain:sydneywaterprooftiling.com.au",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonecarpentry.com.au",
+      "property": "sc-domain:melonecarpentry.com.au",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonecarpentry.com.au",
+      "property": "sc-domain:melonecarpentry.com.au",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonedrains.com.au",
+      "property": "https://www.melonedrains.com.au/",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonedrains.com.au",
+      "property": "https://www.melonedrains.com.au/",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "meloneplumbingvic.com.au",
+      "property": "sc-domain:meloneplumbingvic.com.au",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "meloneplumbingvic.com.au",
+      "property": "sc-domain:meloneplumbingvic.com.au",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonerenovations.com.au",
+      "property": "https://melonerenovations.com.au/",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonerenovations.com.au",
+      "property": "https://melonerenovations.com.au/",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonewaterproofing.com.au",
+      "property": "sc-domain:melonewaterproofing.com.au",
+      "period": "previous_28",
+      "request": {
+        "startDate": "2026-10-04",
+        "endDate": "2026-10-31",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    },
+    {
+      "domain": "melonewaterproofing.com.au",
+      "property": "sc-domain:melonewaterproofing.com.au",
+      "period": "current_28",
+      "request": {
+        "startDate": "2026-11-01",
+        "endDate": "2026-11-28",
+        "type": "web",
+        "dataState": "final",
+        "dimensions": [
+          "query"
+        ],
+        "dimensionFilterGroups": [
+          {
+            "groupType": "and",
+            "filters": [
+              {
+                "dimension": "country",
+                "operator": "equals",
+                "expression": "aus"
+              }
+            ]
+          }
+        ],
+        "aggregationType": "byProperty",
+        "startRow": 0,
+        "rowLimit": 25000
+      },
+      "state": "NOT_READ"
+    }
+  ],
+  "count": 14,
+  "permission_missing": "site_S03; two windows"
+}
