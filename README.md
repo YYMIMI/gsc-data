@@ -2,6 +2,10 @@
 
 YYMIMI 的公開資料倉庫，提供 Grok 等 bot 讀取已清理、已校驗的 GSC／GA4 快照。當前快照是 **2026-12-04 採集批次**，不是工作台全部歷史資料庫。
 
+## 工作台原始碼
+
+現有工作台v12的完整前後端程式碼已加入 [workbench/](workbench/README.md)，包含UI、API、資料模型、遷移、詢盤／歷史趨勢功能與測試。Grok可先讀 [工作台程式地圖](WORKBENCH.md) 及 [來源版本說明](workbench/SOURCE_SNAPSHOT.md)，再查對應元件和資料。
+
 ## 機器人入口
 
 - `latest.json`：最新快照日期、manifest 路徑及 SHA-256。

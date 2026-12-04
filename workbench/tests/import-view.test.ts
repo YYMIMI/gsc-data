@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import ImportView,{getImportRecordId,inferAuditHtml,switchMetricSource} from '../components/ImportView';
+import { emptyState, type AppActions, type Site, type Metric } from '../lib/types';
+
+const site:Site={id:'site_B01',code:'B01',domain:'example.invalid',brand:'待确认',city:'Brisbane',portfolio:'core',service:'',ownerUrl:'',pageStatus:'',indexStatus:'',internalLinks:'',sitemap:'',assignee:'',evidence:'',stage:'审计',nextStep:'',status:'待执行',confirmed:false,notes:''};
+const base:Metric={id:'ga4_1',siteId:site.id,source:'GA4',grain:'site',dateStart:'2026-11-10',dateEnd:'2026-11-22',query:'',page:'',clicks:null,impressions:null,position:null,conversions:null,forms:null,calls:null,device:'',country:'',searchType:'',channel:'',evidence:'',importedAt:'',batchId:'',sessions:87,activeUsers:29,views:144,keyEvents:8,aggregationRole:'primary',dataState:'final'};
+const query:Metric={...base,id:'query_1',source:'GSC',grain:'query',query:'repair test',page:'',clicks:0,impressions:12,position:45,sessions:null,activeUsers:null,views:null,keyEvents:null,aggregationRole:'reference',snapshotId:'historical',referenceReason:'独立 Query 报表，未配对 Page'};
+const props:AppActions={state:{...emptyState,sites:[site],metrics:[base,query]},city:'全部城市',search:'',reload:async()=>{},save:async()=>false,remove:async()=>false,toast:()=>{}};
+const html=renderToStaticMarkup(createElement(ImportView,props));
+// Fails if key events vanish, are labelled as conversions, or distinct Query rows imply a Page.
+assert.ok(html.includes('GA4 关键事件'),'GA4 关键事件应独立显示');
+assert.ok(html.includes('会话')&&html.includes('浏览量'),'原始流量指标不可丢失');
+assert.ok(html.includes('>87<')&&html.includes('>144<')&&html.includes('>8<'),'保留来源原值');
+assert.ok(html.includes('Query 汇总（未配对 Page）'),'Query 单表不能伪造落地页归属');
+assert.ok(html.includes('历史参照'),'参照记录必须显式标记');
+assert.ok(!html.includes('undefined'),'可选字段未填写不显示undefined');
+const partial=renderToStaticMarkup(createElement(ImportView,{...props,state:{...props.state,stateIsPartial:true,metricTotal:31093}}));
+assert.ok(partial.includes('服务端分页'),'大数据工作区必须明确使用服务端分页');
+assert.ok(partial.includes('导出工作区摘要'),'部分工作区状态不能冒称全量备份');
+assert.equal(getImportRecordId({'档案编号':'audit_stable'}, {id:'档案编号'}),'audit_stable','本应用导出CSV的档案ID必须能回流，不能创建随机副本');
+assert.equal(inferAuditHtml('', ''),null,'内容类型未知不等于非HTML资源');
+assert.equal(inferAuditHtml(false, ''),false,'已知非HTML与未知分类分开');
+assert.throws(()=>inferAuditHtml('unknown','text/html'),'非法布尔值不能默默转false');
+const switched=switchMetricSource({...base,property:'old-ga4',sessions:87},'GSC');
+assert.ok(['sessions','activeUsers','views','keyEvents'].every(key=>switched[key as keyof Metric]===null),'切换来源须清除隐藏的GA4指标');
+assert.equal(switched.property,'','切换来源后不保留原资源归属');
+const switchedQuery=switchMetricSource({...query,grain:'query_page',page:'https://example.invalid/page'},'GA4');
+assert.equal(switchedQuery.grain,'site');assert.equal(switchedQuery.page,'');assert.equal(switchedQuery.query,'');
+console.log('Import UI checks passed: independent GA4 metrics, query-only grain, explicit reference role.');

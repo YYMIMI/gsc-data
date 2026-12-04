@@ -6,8 +6,12 @@
 
 - 最新快照清單：<https://raw.githubusercontent.com/YYMIMI/gsc-data/main/latest.json>
 - 純文字資料索引：<https://raw.githubusercontent.com/YYMIMI/gsc-data/main/bot/index.json>
+- 工作台程式地圖：<https://raw.githubusercontent.com/YYMIMI/gsc-data/main/WORKBENCH.md>
+- 工作台原始碼說明：<https://raw.githubusercontent.com/YYMIMI/gsc-data/main/workbench/README.md>
 
 請先讀 `bot/index.json`，再依索引列出的網址讀取 CSV 分片。這些是純文字檔，適合瀏覽器與 Grok 逐檔讀取；無需讓它解壓 ZIP 或 gzip。`latest.json` 指向有日期和 SHA-256 的完整快照，供核對版本。
+
+索引的`workbench`欄位也指向完整應用原始碼。需要分析工作台功能時，先讀`WORKBENCH.md`，再按程式地圖查UI、API、資料模型與匯入計算邏輯；程式碼與今日資料均位於同一倉庫。
 
 可直接交給 Grok：
 

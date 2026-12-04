@@ -17,5 +17,21 @@
       },
       "workbenchImportStatus": "pending_sync"
     }
-  ]
+  ],
+  "workbench": {
+    "path": "workbench",
+    "version": "v12",
+    "upstreamCommit": "e4fd25305a60041444ee2e301a1a3334d51ae451",
+    "readme": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/workbench/README.md",
+    "codeMap": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/WORKBENCH.md",
+    "sourceManifest": "https://raw.githubusercontent.com/YYMIMI/gsc-data/main/workbench/SOURCE_SNAPSHOT.json",
+    "corePaths": [
+      "workbench/components/OperationsApp.tsx",
+      "workbench/lib/analytics.ts",
+      "workbench/lib/server.ts",
+      "workbench/components/ImportView.tsx",
+      "workbench/components/DataCoverageView.tsx",
+      "workbench/db/schema.ts"
+    ]
+  }
 }

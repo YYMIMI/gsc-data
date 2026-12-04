@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {createElement} from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import AuditPagesView from '../components/AuditPagesView';
+import {emptyState,type AppActions} from '../lib/types';
+const props:AppActions={state:{...emptyState,sites:[{id:'site_B01',code:'B01',domain:'example.invalid',brand:'待确认',city:'Brisbane',portfolio:'core',service:'',ownerUrl:'',pageStatus:'',indexStatus:'',internalLinks:'',sitemap:'',assignee:'',evidence:'',stage:'审计',nextStep:'',status:'待执行',confirmed:false,notes:''}],audits:[{id:'audit_one',siteId:'site_B01',url:'https://example.invalid/service',snapshotId:'snapshot_one',statusCode:200,httpStatus:'OK',contentType:'text/html',isHtml:true,indexability:'Indexable',indexabilityStatus:'',title:'Observed page',metaDescription:'',h1:'Service',metaRobots:'',xRobotsTag:'',noindex:null,canonicalUrl:'https://example.invalid/service',redirectUrl:'',redirectType:'',depth:4,folderDepth:1,inlinks:3,uniqueInlinks:2,outlinks:4,uniqueOutlinks:4,wordCount:154,responseTime:0.1,sitemapState:'',gscIndexStatus:'',actualAuditAt:'2026-11-19 12:00:00',auditTimezone:'',sourceObservedAt:'2026-11-19T02:00:00Z',sourceFile:'internal_all.xlsx',sourceSheet:'Sheet1',sourceRow:2,sourceFileSha256:'abc',evidence:'https://example.invalid/source',sourceNote:'历史审计，不代表当前状态',rawFields:{'Address':'https://example.invalid/service'}},{id:'audit_resource',siteId:'site_B01',url:'https://example.invalid/photo.webp',snapshotId:'snapshot_one',statusCode:200,httpStatus:'OK',contentType:'image/webp',isHtml:false,indexability:'Indexable',indexabilityStatus:'',title:'',metaDescription:'',h1:'',metaRobots:'',xRobotsTag:'',noindex:null,canonicalUrl:'',redirectUrl:'',redirectType:'',depth:5,folderDepth:1,inlinks:0,uniqueInlinks:0,outlinks:0,uniqueOutlinks:0,wordCount:null,responseTime:0.05,sitemapState:'',gscIndexStatus:'',actualAuditAt:'2026-11-19 12:00:00',auditTimezone:'',sourceObservedAt:'2026-11-19T02:00:00Z',sourceFile:'internal_all.xlsx',sourceSheet:'Sheet1',sourceRow:3,sourceFileSha256:'abc',evidence:'https://example.invalid/source',sourceNote:'资源记录',rawFields:{'Address':'https://example.invalid/photo.webp'}}]},city:'全部城市',search:'',reload:async()=>{},save:async()=>false,remove:async()=>false,toast:()=>{}};
+const html=renderToStaticMarkup(createElement(AuditPagesView,props));
+assert.ok(html.includes('URL 审计档案'),'显示独立审计档案');
+assert.ok(html.includes('HTML 页面')&&html.includes('非 HTML 资源'),'页面与资源分开');
+assert.ok(html.includes('可索引性不等于 GSC 收录状态'),'不把爬虫可索引性当GSC收录');
+assert.ok(html.includes('时区未提供'),'没有猜测审计时区');
+assert.ok(html.includes('未提供')&&!html.includes('undefined'),'缺少数据不补零');
+assert.ok(html.includes('原始字段')&&html.includes('internal_all.xlsx'),'保留原表可追溯信息');
+const unknownProps={...props,state:{...props.state,audits:[{...props.state.audits[0],isHtml:null,contentType:''}]}};
+const unknownHtml=renderToStaticMarkup(createElement(AuditPagesView,unknownProps));
+assert.ok(unknownHtml.includes('分类未提供'),'未知类型不能归为非HTML资源');
+console.log('Audit archive UI checks passed: resource distinction, provenance, missing data.');
